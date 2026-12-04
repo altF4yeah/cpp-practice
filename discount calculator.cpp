@@ -17,7 +17,7 @@ int main() {
     int amt, d;
 
     cout<<"Enter Total Amout: ";
-    cin>>d;
+    cin>>amt;
 
     if (amt<100)
     {
@@ -25,7 +25,7 @@ int main() {
     }
     else if (amt>=100 && amt<500)
     {
-        d = 10;
+        d=10;
     }
     else if (amt>=500)
     {
